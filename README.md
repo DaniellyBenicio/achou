@@ -1,5 +1,7 @@
 # Achou
 
+**[Abrir o site](https://daniellybenicio.github.io/achou/)** · Angular, TypeScript, SCSS e PWA
+
 Site para moradores de Lavras da Mangabeira, Ceará, saberem se um remédio do SUS está disponível e se devem buscar na Farmácia Central ou no CAPS.
 
 **Protótipo, não é um site oficial. Dados fictícios.** Remédios e quantidades são inventados, e os horários ainda estão a confirmar. Os endereços e os pontos no mapa dos dois locais são reais, conferidos no Google Maps.
