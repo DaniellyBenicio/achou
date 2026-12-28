@@ -1,0 +1,14 @@
+{
+  "nome": "Achou",
+  "subtitulo": "Seu remédio, sem viagem perdida.",
+  "fraseDivulgacao": "Tem? Achou!",
+  "descricao": "Veja se o remédio do SUS está disponível em Lavras da Mangabeira, Ceará, e onde buscar.",
+  "avisoTeste": "Teste: dados fictícios",
+  "rodape": "Protótipo, não é um site oficial. Dados fictícios.",
+  "logoFundoAzul": "marca/achou-logo-fundo-azul.svg",
+  "logoFundoClaro": "marca/achou-logo-fundo-claro.svg",
+  "iconeSvg": "marca/achou-icone.svg",
+  "iconePng": "marca/achou-icone-512.png",
+  "corPrincipal": "#030680",
+  "corFundo": "#FFFFFF"
+}

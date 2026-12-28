@@ -1,0 +1,23 @@
+{
+  "name": "Achou",
+  "short_name": "Achou",
+  "description": "Veja se o remédio do SUS está disponível em Lavras da Mangabeira, Ceará, e onde buscar.",
+  "lang": "pt-BR",
+  "display": "standalone",
+  "scope": "./",
+  "start_url": "./",
+  "theme_color": "#030680",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "marca/achou-icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "marca/achou-icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

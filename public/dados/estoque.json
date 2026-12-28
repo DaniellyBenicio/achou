@@ -1,0 +1,384 @@
+{
+  "aviso": "Dados fictícios. As datas são ajustadas ao abrir o site, a partir de \"referencia\".",
+  "referencia": "2026-12-28T08:10:00-03:00",
+  "locais": [
+    {
+      "id": "FARMACIA_CENTRAL",
+      "nome": "Farmácia Central",
+      "nomeCompleto": "Central de Abastecimento Farmacêutico (CAF)",
+      "endereco": "Rua Cel. Raimundo Augusto Lima, Lavras da Mangabeira",
+      "mapa": "-6.7519279,-38.9640898",
+      "oQueLevar": "Receita, documento com foto e cartão do Sistema Único de Saúde (SUS)."
+    },
+    {
+      "id": "CAPS",
+      "nome": "CAPS",
+      "nomeCompleto": "Centro de Atenção Psicossocial",
+      "endereco": "Rua Xavier Ângelo, 59, Centro (Rua da Praia), Lavras da Mangabeira",
+      "mapa": "-6.7559303,-38.9625385",
+      "oQueLevar": "Receita, documento com foto e cartão do Sistema Único de Saúde (SUS)."
+    }
+  ],
+  "itens": [
+    {
+      "id": "losartana-50-mg",
+      "nome": "Losartana",
+      "dose": "50 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 1240,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-15",
+        "quantidade": 3000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "losartana-100-mg",
+      "nome": "Losartana",
+      "dose": "100 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "ACABANDO",
+      "quantidade": 120,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-15",
+        "quantidade": 900
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "metformina-500-mg",
+      "nome": "Metformina",
+      "dose": "500 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 2100,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-15",
+        "quantidade": 4000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "metformina-850-mg",
+      "nome": "Metformina",
+      "dose": "850 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "ACABANDO",
+      "quantidade": 90,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-01",
+        "quantidade": 2000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "sinvastatina-20-mg",
+      "nome": "Sinvastatina",
+      "dose": "20 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "EM_FALTA",
+      "quantidade": 0,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-11-28",
+        "quantidade": 2000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "sinvastatina-40-mg",
+      "nome": "Sinvastatina",
+      "dose": "40 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 860,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-15",
+        "quantidade": 1500
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "captopril-25-mg",
+      "nome": "Captopril",
+      "dose": "25 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 1500,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-10",
+        "quantidade": 3000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "enalapril-10-mg",
+      "nome": "Enalapril",
+      "dose": "10 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 740,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-10",
+        "quantidade": 2000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "enalapril-20-mg",
+      "nome": "Enalapril",
+      "dose": "20 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "ACABANDO",
+      "quantidade": 60,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-01",
+        "quantidade": 1000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "hidroclorotiazida-25-mg",
+      "nome": "Hidroclorotiazida",
+      "dose": "25 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 1900,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-15",
+        "quantidade": 3000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "amoxicilina-500-mg",
+      "nome": "Amoxicilina",
+      "dose": "500 mg",
+      "forma": "Cápsula",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "ACABANDO",
+      "quantidade": 84,
+      "unidade": {
+        "singular": "cápsula",
+        "plural": "cápsulas"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-10",
+        "quantidade": 1050
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "dipirona-500-mg",
+      "nome": "Dipirona",
+      "dose": "500 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 2300,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-15",
+        "quantidade": 5000
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "omeprazol-20-mg",
+      "nome": "Omeprazol",
+      "dose": "20 mg",
+      "forma": "Cápsula",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 1120,
+      "unidade": {
+        "singular": "cápsula",
+        "plural": "cápsulas"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-10",
+        "quantidade": 2800
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "paracetamol-500-mg",
+      "nome": "Paracetamol",
+      "dose": "500 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 980,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-10",
+        "quantidade": 2000
+      },
+      "atualizadoEm": "2026-12-22T09:30:00-03:00"
+    },
+    {
+      "id": "prednisona-20-mg",
+      "nome": "Prednisona",
+      "dose": "20 mg",
+      "forma": "Comprimido",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "TEM",
+      "quantidade": 310,
+      "unidade": {
+        "singular": "comprimido",
+        "plural": "comprimidos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-10",
+        "quantidade": 500
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "prednisolona-3-mg-ml",
+      "nome": "Prednisolona",
+      "dose": "3 mg/mL",
+      "forma": "Frasco",
+      "local": "FARMACIA_CENTRAL",
+      "situacao": "ACABANDO",
+      "quantidade": 1,
+      "unidade": {
+        "singular": "frasco",
+        "plural": "frascos"
+      },
+      "ultimaChegada": {
+        "data": "2026-12-01",
+        "quantidade": 40
+      },
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "fluoxetina-20-mg",
+      "nome": "Fluoxetina",
+      "dose": "20 mg",
+      "forma": "Cápsula",
+      "local": "CAPS",
+      "situacao": "TEM",
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "amitriptilina-25-mg",
+      "nome": "Amitriptilina",
+      "dose": "25 mg",
+      "forma": "Comprimido",
+      "local": "CAPS",
+      "situacao": "TEM",
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "clonazepam-2-mg",
+      "nome": "Clonazepam",
+      "dose": "2 mg",
+      "forma": "Comprimido",
+      "local": "CAPS",
+      "situacao": "TEM",
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "diazepam-5-mg",
+      "nome": "Diazepam",
+      "dose": "5 mg",
+      "forma": "Comprimido",
+      "local": "CAPS",
+      "situacao": "TEM",
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "diazepam-10-mg",
+      "nome": "Diazepam",
+      "dose": "10 mg",
+      "forma": "Comprimido",
+      "local": "CAPS",
+      "situacao": "ACABANDO",
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "risperidona-2-mg",
+      "nome": "Risperidona",
+      "dose": "2 mg",
+      "forma": "Comprimido",
+      "local": "CAPS",
+      "situacao": "ACABANDO",
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "carbamazepina-200-mg",
+      "nome": "Carbamazepina",
+      "dose": "200 mg",
+      "forma": "Comprimido",
+      "local": "CAPS",
+      "situacao": "EM_FALTA",
+      "atualizadoEm": "2026-12-28T08:10:00-03:00"
+    },
+    {
+      "id": "haloperidol-5-mg",
+      "nome": "Haloperidol",
+      "dose": "5 mg",
+      "forma": "Comprimido",
+      "local": "CAPS",
+      "situacao": "TEM",
+      "atualizadoEm": "2026-12-22T09:30:00-03:00"
+    }
+  ]
+}

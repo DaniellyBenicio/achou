@@ -1,0 +1,44 @@
+{
+  "name": "achou",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "marca": "node scripts/gerar-marca.mjs",
+    "prestart": "npm run marca",
+    "start": "ng serve",
+    "prebuild": "npm run marca",
+    "build": "ng build",
+    "prebuild:pages": "npm run marca",
+    "build:pages": "ng build --base-href /achou/",
+    "pretest": "npm run marca",
+    "test": "ng test --watch=false",
+    "verificar": "node scripts/verificar.mjs"
+  },
+  "private": true,
+  "packageManager": "npm@10.9.2",
+  "dependencies": {
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "@angular/service-worker": "^22.3.4",
+    "@fontsource/baloo-2": "^6.0.1",
+    "@fontsource/pt-sans": "^6.0.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "^22.3.2",
+    "@angular/compiler-cli": "^22.3.0",
+    "axe-core": "^4.10.3",
+    "jsdom": "^31.0.0",
+    "node": "^24.24.0",
+    "playwright-core": "^1.65.2",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "vitest": "^5.0.0"
+  }
+}
